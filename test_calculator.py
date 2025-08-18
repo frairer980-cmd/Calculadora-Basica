@@ -19,3 +19,7 @@ def test_divide():
 def test_sqrt_approx():
     assert 1.414 <= sqrt_approx(2) <= 1.415  # √2 ≈ 1.414
     assert 3.0 <= sqrt_approx(9) <= 3.001
+
+def test_exp_approx():
+    assert 2.718 <= exp_approx(1) <= 2.719  # e^1 ≈ 2.718
+    assert 1.0 == exp_approx(0)
